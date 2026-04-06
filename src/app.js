@@ -1,1 +1,1 @@
-console.log('app started');
+console.log('Version A - from first branch');
